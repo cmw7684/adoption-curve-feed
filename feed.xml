@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Adoption Curve</title>
+    <link>https://cmw7684.github.io/adoption-curve-feed/</link>
+    <atom:link href="https://cmw7684.github.io/adoption-curve-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A weekday AI briefing for an AI implementation lead in UK pensions: news, practical ideas, risks and regulation.</description>
+    <language>en-gb</language>
+    <lastBuildDate>Sun, 06 Dec 2026 11:58:00 +0000</lastBuildDate>
+    <itunes:author>The Adoption Curve</itunes:author>
+    <itunes:image href="https://cmw7684.github.io/adoption-curve-feed/cover.jpg"/>
+    <image><url>https://cmw7684.github.io/adoption-curve-feed/cover.jpg</url><title>The Adoption Curve</title><link>https://cmw7684.github.io/adoption-curve-feed/</link></image>
+    <itunes:category text="Technology"></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+
+  </channel>
+</rss>
