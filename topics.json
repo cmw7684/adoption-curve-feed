@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "date": "2026-12-07",
+    "title": "AI finds cracks in internet encryption: the post-quantum push",
+    "headlines": [
+      "FBI warns of autonomous AI-driven cyberattacks (Artex), 5 Dec",
+      "Jonathan Reynolds rejects new UK law to slow frontier AI, 6 Dec",
+      "Bank of England/FCA AI Consortium first report: tripwires and safe reduced mode, 3 Dec",
+      "OpenAI GPT-6.2 Cyber (gated access); Anthropic delays next frontier pre-training to January"
+    ],
+    "main_story": "OpenAI and Anthropic confirm unreleased AI models found weaknesses in RSA/ECC-era cryptography; NSA/CISA, NCSC (2031 priority deadline), PRA and BoE urge faster post-quantum migration; pensions angle = long-lived member data, harvest now decrypt later, supplier PQC plans, crypto-agility for Procentia-style software",
+    "in_practice": "Hymans Robertson AI tool for TPA correspondence indexing/routing (18 Nov 2026) and Trafalgar House 8-month pilot using AI to interpret scheme rules and draft benefit specifications; first step: test AI spec drafting against an existing signed-off spec",
+    "risk": "FCA good and poor practice for personal AI agents (30 Nov 2026) and FCA approach to agentic AI: accountability stays with firm/SMF, Consumer Duty, identify agents and check mandate, test end to end",
+    "try_this": "GitHub Copilot Chat agent mode: build a first-draft cryptography inventory of a repo (encryption, signing, hashing, TLS; flag RSA/ECC) - software engineering",
+    "special": "Stack Watch: Claude on by default in M365 Copilot for UK tenants from 9 Dec (US processing); Copilot Workspaces; Copilot Credits past usage limits; GitHub Copilot Opus 4.8 fast retired, JetBrains automation; Hebbia December release (knowledge graphs, autonomous agents beta, Matrix in Copilot, custom MCP); OpenAI Dots; Claude Apple Watch; Wordsmith nothing new",
+    "sources": [
+      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "https://www.netresult.uk.com/ncsc-ai-encryption-post-quantum-warning-december-2026/",
+      "https://www.bankingnewsai.com/post-quantum-banking",
+      "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+      "https://www.unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/",
+      "https://www.resultsense.com/news/2026-12-04-boe-fca-ai-consortium-report-agentic-failure-library/",
+      "https://www.orcarouter.ai/blog/openai-anthropic-week-49-2026",
+      "https://www.professionalpensions.com/news/4539172/hymans-launches-ai-tool-party-administration",
+      "https://www.pensionsage.com/pa/AI-has-clear-role-to-play-in-supporting-administrators.php",
+      "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+      "https://www.lewissilkin.com/insights/2026/12/03/fca-issues-statement-on-agentic-ai-in-financial-services-102od3g",
+      "https://www.theregister.com/ai-and-ml/2026/11/10/microsoft-is-giving-claude-the-keys-to-uk-copilot-tenants-by-default/5308693",
+      "https://changepilot.cloud/blog/december-2026-microsoft-365-updates-claude-copilot-teams",
+      "https://github.blog/changelog/label/copilot/",
+      "https://www.hebbia.com/blog/whats-new-december-disclosure-2026"
+    ]
+  }
+]

@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/adoption-curve-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A weekday AI briefing for an AI implementation lead in UK pensions: news, practical ideas, risks and regulation.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:04:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:56:17 +0000</lastBuildDate>
     <itunes:author>The Adoption Curve</itunes:author>
     <itunes:image href="https://cmw7684.github.io/adoption-curve-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/adoption-curve-feed/cover.jpg</url><title>The Adoption Curve</title><link>https://cmw7684.github.io/adoption-curve-feed/</link></image>
     <itunes:category text="Technology"></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Monday 7 December: AI finds cracks in internet encryption</title>
+      <description>OpenAI and Anthropic confirm their AI models found weaknesses in internet encryption, and what the post-quantum push means for a pensions business with long-lived member data. Plus Hymans Robertson and Trafalgar House using AI in pensions admin, the FCA on AI agents, and Stack Watch: Claude switches on by default in UK Copilot tenants on 9 December. Try this week: use GitHub Copilot to draft a cryptography inventory of a codebase.</description>
+      <itunes:summary>OpenAI and Anthropic confirm their AI models found weaknesses in internet encryption, and what the post-quantum push means for a pensions business with long-lived member data. Plus Hymans Robertson and Trafalgar House using AI in pensions admin, the FCA on AI agents, and Stack Watch: Claude switches on by default in UK Copilot tenants on 9 December. Try this week: use GitHub Copilot to draft a cryptography inventory of a codebase.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 06:56:17 +0000</pubDate>
+      <guid isPermaLink="false">curve-d3411c91fec4bdb4</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/58dc1a5ece0bf1bb5f59c412f145eed6.mp4?Expires=1797231312&amp;Signature=gHmsMSQFZ5CvwLZ3JoVnPa6Ljc71GHKhqCd4Wk5xggYw2YJ5cS5tYRrFRYH7LDDLEzaA9HbfyjKhDr5zk1Ps1ygC~sxwh2bQZLn744MaqRZGbFbEqtUCL1unW8aFviUMppRcoWfFeF7ciFPOCv5JEnz20mO9pX~I7l7mOQ6h5RyDn8YFu~2XouXsk0jsmObMZiAEhmerMl6kJP6AXgDws6bML7HWGPXWftPYN0wQdkQQl~X-KwBPFa2fs9WccoMX-XgwXtJuvUfHrPy79AYg~VRYzzU~rouPreTb9pDKWXfxeTvTaCQkVjMZT~qFZRDj~JOwR5nfBFqYv0HLzaDA4w__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Welcome to The Adoption Curve</title>
       <description>A one-minute introduction from Nicola and Alistaire: what the weekday show covers, the weekly segments, and how to send in mailbag questions.</description>
