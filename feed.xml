@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/adoption-curve-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A weekday AI briefing for an AI implementation lead in UK pensions: news, practical ideas, risks and regulation.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:56:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:06:41 +0000</lastBuildDate>
     <itunes:author>The Adoption Curve</itunes:author>
     <itunes:image href="https://cmw7684.github.io/adoption-curve-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/adoption-curve-feed/cover.jpg</url><title>The Adoption Curve</title><link>https://cmw7684.github.io/adoption-curve-feed/</link></image>
     <itunes:category text="Technology"></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Tuesday 8 December: Pipedream breach and the hidden risk in AI agent connectors</title>
+      <description>The main story: an AI integration platform breach exposed customers' static API keys, and what it means for connector inventories, vendor sub-processors and scoped access. In practice: Manulife's reuse model for approved AI. Risk: the Pensions Ombudsman moves to limit AI-assisted complaints. Try this week: use Copilot in Word to list every distinct issue in a long member complaint, with page references, for human review.</description>
+      <itunes:summary>The main story: an AI integration platform breach exposed customers' static API keys, and what it means for connector inventories, vendor sub-processors and scoped access. In practice: Manulife's reuse model for approved AI. Risk: the Pensions Ombudsman moves to limit AI-assisted complaints. Try this week: use Copilot in Word to list every distinct issue in a long member complaint, with page references, for human review.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 07:06:41 +0000</pubDate>
+      <guid isPermaLink="false">curve-ae7582ae3310aeae</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/735ff49a44b39a49715abc8126944294.mp4?Expires=1797318080&amp;Signature=hQ3FAGhy6EOi2510UtPF0kIuZMnFb8~rEWIzgU9F1BYP3GsSMnQDI5gXtwsToLfHMk9dcQfvQk9GWHvfOy2PulRm~pNa0iX5aworMziIQ4ScTMm5ksXUgMGqo2Z-sm-69LfYce2G4bESP~WG0nWUMSXeiPnaxwhEm2A0yvhisLLf-~BIGO7BU0j0J0nRNp1rD~ESrhMImnY4H0UO7Ha8CUt5BhOfOAXd69NdfQsmK4jVb3apy0sCsFnzx6wMwSCwAe~NYJ5zkUglsADdfs-k5zknaWHjB1jjdweu7UASjIhzh7N1GKFaWLvLN9QKwIqkyOQY~PeZ6yi0XqGwFupa0w__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Monday 7 December: AI finds cracks in internet encryption</title>
       <description>OpenAI and Anthropic confirm their AI models found weaknesses in internet encryption, and what the post-quantum push means for a pensions business with long-lived member data. Plus Hymans Robertson and Trafalgar House using AI in pensions admin, the FCA on AI agents, and Stack Watch: Claude switches on by default in UK Copilot tenants on 9 December. Try this week: use GitHub Copilot to draft a cryptography inventory of a codebase.</description>

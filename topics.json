@@ -31,5 +31,34 @@
       "https://github.blog/changelog/label/copilot/",
       "https://www.hebbia.com/blog/whats-new-december-disclosure-2026"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Pipedream breach: the hidden risk in AI agent connectors",
+    "headlines": [
+      "MI6 chief Blaise Metreweli calls for AI crisis hotlines with China and pre-release model testing (Doha Forum, 5 Dec)",
+      "Cohere Transcribe 2 and 450M-parameter Nano open speech recognition models (7 Dec)",
+      "Google Cloud Gemini 4 Hydrogen and Neon agent models, vendor claims 50-80% lower cost per task",
+      "OpenEuroLLM releases fully open Prelude 9B (35 languages, Leonardo supercomputer)",
+      "OpenAI claims disproof of smooth 4D generalised Poincare conjecture; needs independent review"
+    ],
+    "main_story": "Pipedream (connects AI agents to 3,000+ apps) breached 2-4 Dec: dev environment code copied, workspace invitation flaw used to extract static API keys and call third-party systems; service taken offline; Perplexity disabled Computer connectors, told users to rotate static keys, no indication OAuth tokens affected. Lessons: connector layer as fourth-party supply chain, static keys vs scoped OAuth, connector inventory, vendor sub-processor questions, rotation drill, Procentia product design for scoped tokens/agent identity/audit logs",
+    "in_practice": "Manulife enterprise AI platform with reuse of approved AI solutions: ~$300m value by end-2025 (own estimate), >$1bn target by 2027, 30% developer productivity, Quick Quote automates ~half of preliminary underwriting, Copilot to 30,000+ staff; first step: write up three proven prompts/agents as approved one-page patterns",
+    "risk": "Pensions Ombudsman to limit length of submissions and publish guidance on AI use after rise in AI-assisted complaints (85-page Royal Mail Statutory Pension Plan complaint); plan capacity, capture every distinct issue, brief trustees on IDRP",
+    "try_this": "Copilot in Word: list every separate issue in a long member complaint with quoted sentence and page number, flag checkable facts; human reviews against original - complaints and member administration",
+    "special": "None (Tuesday): extended main story and in practice",
+    "sources": [
+      "https://status.pipedream.com/",
+      "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "https://ai.info/news/pipedream-offline-api-key-breach",
+      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "https://ai.info/news/mi6-chief-ai-crisis-hotlines-china",
+      "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+      "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/",
+      "https://www.nature.com/articles/d41586-026-03994-0",
+      "https://ncfacanada.org/manulife-ai-platform-insurance-wealth-management/",
+      "https://www.pensions-expert.com/regulation/pensions-ombudsman-plans-process-changes-to-tackle-rise-of-ai-complaints/70404.article"
+    ]
   }
 ]
