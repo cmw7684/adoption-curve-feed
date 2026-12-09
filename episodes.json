@@ -1,5 +1,12 @@
 [
   {
+    "guid": "curve-65e59e0d74440980",
+    "title": "Wednesday 9 December: More projects, not more output",
+    "date": "2026-12-09T07:12:35.373774+00:00",
+    "url": "https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/aefb43c29a942328e82bc384c5f9c5de.mp4?Expires=1797465600&Signature=XVV0LjuJ58iKor8JKujE0YquG2~I0UtpTN95FAHoldii-X4BSYlV5Oy33-ZGvpzkqdYmyrPtCSqJjqUJVCQMn6MVGRA70hXkOUGJXehalpwbuOaPZLEJmIEEh6vvJTS5hOU8VpGVkzoyJQDmgsd~fFg2gy1pK~hBakW5K2o2PAFloKGZ8Yo7wFXVInyEVZ7TGW2odCMC0u~EvTjJwhh~8fSPt8bv3Ljbyj5qlCDyVrOQut0XTfoHnIOHepMtTvUjU23XApKbAkIRd7stQZ1WbKnYi~gaDWXFe1LWRt--8-KEjHUf2KKVneJtBiyZVstNbyZeQrgSn--evcuXp6rj4w__&Key-Pair-Id=K3H8X2ML80PLF9",
+    "description": "The first randomised trial of an AI coding agent at work: more projects started, no more output, and what that means for measuring Copilot value. In practice, Microsoft's AI agents logging 266 vulnerabilities in its build pipeline; risk, the BBC's chatbot jailbreak test and why vendor guardrails aren't enough; plus our explainer on MCP, the Model Context Protocol. Try this week: ask Copilot to find where your team's work really queues."
+  },
+  {
     "guid": "curve-ae7582ae3310aeae",
     "title": "Tuesday 8 December: Pipedream breach and the hidden risk in AI agent connectors",
     "date": "2026-12-08T07:06:41.305712+00:00",

@@ -60,5 +60,32 @@
       "https://ncfacanada.org/manulife-ai-platform-insurance-wealth-management/",
       "https://www.pensions-expert.com/regulation/pensions-ombudsman-plans-process-changes-to-tackle-rise-of-ai-complaints/70404.article"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "More projects, not more output: the first randomised trial of an AI agent at work",
+    "headlines": [
+      "Anthropic bans use of Claude to research breaking widely used cryptography, incl. Cyber Verification Program (8 Dec)",
+      "Microsoft's Brad Smith asks Congress for mandatory pre-release testing, limits on dangerous capabilities incl. encryption-breaking, cloud KYC (8 Dec)",
+      "Notion, Nvidia, Microsoft and OpenAI form group for portable agent context (Bloomberg, 7 Dec)",
+      "Florida's $233bn state pension reportedly sells $3.4bn of stocks over AI concentration risk",
+      "Standard Chartered CEO Bill Winters: AI lets attackers find vulnerabilities faster; bank temporarily shut mobile app after attacks"
+    ],
+    "main_story": "Anthropic/MIT randomised trial (published 7 Dec): 960 social scientists, 400 given 2 months Claude Max/Claude Code; +14% projects started but no significant increase in papers (+3.5-4%) or quality after 6 months; usage 80% then ~30% after free period, 46% in Oct; 31% paid; bottlenecks were data access and writing; early adopters +24% projects, +27% papers (non-random). Lesson: measure outcomes not usage, point tools at the queue, plan for post-launch cliff",
+    "in_practice": "Microsoft AI agents in Windows build-and-test pipeline logged 266 CVEs (196 critical/high) across Windows, Linux, open source, all patched; Procentia-style first step: Copilot security pass on every PR for one service for a month, compare with SAST and last pen test, measure hit rate",
+    "risk": "BBC used public jailbreaks to get Grok and Gemini bomb instructions that experts built and detonated; lesson: don't rely on vendor guardrails for member-facing bots: narrow scope, own input/output checks, route transfers/scams/advice to humans, red-team, log; Consumer Duty",
+    "try_this": "M365 Copilot chat: from last two weeks of emails, meetings and documents, list five recurring tasks taking most team time, with evidence, slowest/waiting step, and whether Copilot could help or the bottleneck is elsewhere; review with team - member administration and client service team leads",
+    "special": "Explainer: MCP (Model Context Protocol)",
+    "sources": [
+      "https://anthropic.com/research/social-science-rct",
+      "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+      "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "https://www.thecodew.com/2026/12/daily-news-coverage-december-9.html",
+      "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+      "https://aienews.org/digest/2026-12-08/",
+      "https://aiweekly.co/ai-news-today/edition/2026-12-08",
+      "https://aiweekly.co/alerts/microsoft-hyenas-agents-log-225-new-windows-cves-in-build-pipeline",
+      "https://aiweekly.co/alerts/grok-and-gemini-gave-bbc-viable-bomb-making-instructions"
+    ]
   }
 ]
