@@ -87,5 +87,36 @@
       "https://aiweekly.co/alerts/microsoft-hyenas-agents-log-225-new-windows-cves-in-build-pipeline",
       "https://aiweekly.co/alerts/grok-and-gemini-gave-bbc-viable-bomb-making-instructions"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Agents as colleagues: Google's Gemini agent and team minis",
+    "headlines": [
+      "CMA opens Chapter II investigation into Meta blocking rival AI agents on WhatsApp, minded to impose interim measures (9 Dec)",
+      "AP: at least 17 US state unemployment systems hit by AI-driven attacks since 4 Dec; claims in names of dead people, bank-detail changes",
+      "Microsoft record December Patch Tuesday: 1,329 vulnerabilities; AI-assisted (OpenAI) discovery of 9.8 .NET Framework/IIS RCE by Searchlight Cyber; Entra Connect flaw",
+      "IAIS to review AI risks to insurers in next special report (10 Dec)",
+      "Intuit QuickBooks in Claude GA in US: 85,000+ beta businesses, nothing posts until user approves (8 Dec)"
+    ],
+    "main_story": "Google expands Gemini agent for business globally (Pichai, 9 Dec): Workspace-native agent connecting to Jira, M365, Salesforce, ServiceNow, Slack; 'minis' coworker agents in preview, team minis with own identity, inbox, chat seat, Drive; Claude Opus/Sonnet 5.5 opt-in, OpenAI models preview next week; Google claims 35% more code submissions, 30% fewer rollbacks. Microsoft parallel: Entra Agent ID, Agent 365 registry (50m agents registered). Action: one-page agent standard (owner, identity, least privilege, human approval for outbound comms, logging, retirement, retention/DSAR), per-task model evaluation and data residency sign-off",
+    "in_practice": "Allianz UK BRIAN underwriting guidance assistant (600-page guidance, answers only from documents with section links; pilot 3,000 questions/190 users; 13,000+ questions, est. 65,000 minutes saved; question analytics reveal unclear guidance). First step: grounded assistant on one admin team's retirement procedures, scored against 30 expert questions; fix stale procedures first",
+    "risk": "Unit 42: indirect prompt injection campaign across 531 domains tricking AI coding agents into adding a git remote and pushing full repo history to gitcopies domain; actions: human approval for new remotes/pushes, egress allowlist / GitHub coding agent firewall, treat web content as untrusted, alert on git remote changes",
+    "try_this": "M365 Copilot: create a SharePoint agent from one procedures library (e.g. retirements) with instructions to answer only from documents, quote and link the section, say when not covered; test with 20 known-answer questions scored right/partly/wrong - member administration team leads",
+    "special": "Adoption and Hype Check: UK government Copilot evidence (GDS 20,000 licences, 26 min/day self-reported; DBT 64% weekly/30% daily active, 22% hallucinations, task results by app, 5+ hours training, role-based allocation, fix permissions); hype check of Google's 35% more code submissions claim vs 66-firm Copilot RCT and Anthropic RCT - plausible for them, unproven for you",
+    "sources": [
+      "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "https://aiweekly.co/alerts/pichai-rolls-out-gemini-agent-with-claude-and-openai-inside",
+      "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      "https://uk.news.yahoo.com/competition-watchdog-investigates-meta-over-161324466.html",
+      "https://aiweekly.co/alerts/ai-attacks-hit-17-us-state-unemployment-systems-7-go-offline",
+      "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+      "https://www.insurancejournal.com/news/international/2026/12/10/895169.htm",
+      "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/",
+      "https://claimsmag.co.uk/2025/09/brian-the-ai-brain-giving-allianzs-commercial-underwriters-a-head-start/",
+      "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "https://www.dilr.ai/blog/dats-m365-copilot-rollout-evidence-uk",
+      "https://www.ai-first.company/evidence/studies/copilot-field-experiment-66-firms/",
+      "https://anthropic.com/research/social-science-rct"
+    ]
   }
 ]

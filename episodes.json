@@ -1,5 +1,12 @@
 [
   {
+    "guid": "curve-f05f95809d1965f6",
+    "title": "Thursday 10 December: Agents as colleagues - Google's Gemini agent and team minis",
+    "date": "2026-12-10T07:21:15.183880+00:00",
+    "url": "https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/2d735b1ed0a5068108b7dbcbbde33392.mp4?Expires=1797552000&Signature=QMaZGhYrYOEgSoU~4DztUmgEylMnq~HymTTuCna2KF4pylNxFg3bZT2nGzQ~DV1T1GSvOQJkKoR3cbltrZ9S2Bs8e0o5-oXO2FPxx8ptViV0BWPMel5O-cXd12ClTL0PHjmbxox~6YwB7QGlzg09G7jANwk6M7HXCefdw4JZ9D66zs~j8YaXrlGVfKSHu8rBaEJlt16vD2Gg0P-ZJDaSPlLkMjPNuGpz74wG0iY5zOeRMrqs9WKCMe7Vi3rkqThHVdSTEncSOTyNHkI3WXmvcKfrrRJ046KeTJcF~zafmeQkXIFkAkA5yLyWec2UDVRcasCxdVOufiXDyR3tkEyvLg__&Key-Pair-Id=K3H8X2ML80PLF9",
+    "description": "Google rolls out its Gemini agent for business globally, with 'minis' coworker agents that get their own identity and inbox, plus Claude and OpenAI models inside; what agents-as-colleagues means for a Microsoft shop. In practice: Allianz UK's BRIAN guidance assistant for underwriters. Risk: a 531-domain prompt-injection campaign tricking AI coding agents into pushing repos to an attacker. Adoption and Hype Check: UK government Copilot evidence, and Google's 35 percent coding claim tested. Try this: build a SharePoint agent on one procedures library and test it with 20 known-answer questions."
+  },
+  {
     "guid": "curve-65e59e0d74440980",
     "title": "Wednesday 9 December: More projects, not more output",
     "date": "2026-12-09T07:12:35.373774+00:00",

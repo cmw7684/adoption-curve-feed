@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/adoption-curve-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A weekday AI briefing for an AI implementation lead in UK pensions: news, practical ideas, risks and regulation.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:12:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:21:15 +0000</lastBuildDate>
     <itunes:author>The Adoption Curve</itunes:author>
     <itunes:image href="https://cmw7684.github.io/adoption-curve-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/adoption-curve-feed/cover.jpg</url><title>The Adoption Curve</title><link>https://cmw7684.github.io/adoption-curve-feed/</link></image>
     <itunes:category text="Technology"></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Thursday 10 December: Agents as colleagues - Google's Gemini agent and team minis</title>
+      <description>Google rolls out its Gemini agent for business globally, with 'minis' coworker agents that get their own identity and inbox, plus Claude and OpenAI models inside; what agents-as-colleagues means for a Microsoft shop. In practice: Allianz UK's BRIAN guidance assistant for underwriters. Risk: a 531-domain prompt-injection campaign tricking AI coding agents into pushing repos to an attacker. Adoption and Hype Check: UK government Copilot evidence, and Google's 35 percent coding claim tested. Try this: build a SharePoint agent on one procedures library and test it with 20 known-answer questions.</description>
+      <itunes:summary>Google rolls out its Gemini agent for business globally, with 'minis' coworker agents that get their own identity and inbox, plus Claude and OpenAI models inside; what agents-as-colleagues means for a Microsoft shop. In practice: Allianz UK's BRIAN guidance assistant for underwriters. Risk: a 531-domain prompt-injection campaign tricking AI coding agents into pushing repos to an attacker. Adoption and Hype Check: UK government Copilot evidence, and Google's 35 percent coding claim tested. Try this: build a SharePoint agent on one procedures library and test it with 20 known-answer questions.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 07:21:15 +0000</pubDate>
+      <guid isPermaLink="false">curve-f05f95809d1965f6</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/2d735b1ed0a5068108b7dbcbbde33392.mp4?Expires=1797552000&amp;Signature=QMaZGhYrYOEgSoU~4DztUmgEylMnq~HymTTuCna2KF4pylNxFg3bZT2nGzQ~DV1T1GSvOQJkKoR3cbltrZ9S2Bs8e0o5-oXO2FPxx8ptViV0BWPMel5O-cXd12ClTL0PHjmbxox~6YwB7QGlzg09G7jANwk6M7HXCefdw4JZ9D66zs~j8YaXrlGVfKSHu8rBaEJlt16vD2Gg0P-ZJDaSPlLkMjPNuGpz74wG0iY5zOeRMrqs9WKCMe7Vi3rkqThHVdSTEncSOTyNHkI3WXmvcKfrrRJ046KeTJcF~zafmeQkXIFkAkA5yLyWec2UDVRcasCxdVOufiXDyR3tkEyvLg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Wednesday 9 December: More projects, not more output</title>
       <description>The first randomised trial of an AI coding agent at work: more projects started, no more output, and what that means for measuring Copilot value. In practice, Microsoft's AI agents logging 266 vulnerabilities in its build pipeline; risk, the BBC's chatbot jailbreak test and why vendor guardrails aren't enough; plus our explainer on MCP, the Model Context Protocol. Try this week: ask Copilot to find where your team's work really queues.</description>
