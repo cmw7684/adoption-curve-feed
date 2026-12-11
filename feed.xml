@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/adoption-curve-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A weekday AI briefing for an AI implementation lead in UK pensions: news, practical ideas, risks and regulation.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:21:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:01:40 +0000</lastBuildDate>
     <itunes:author>The Adoption Curve</itunes:author>
     <itunes:image href="https://cmw7684.github.io/adoption-curve-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/adoption-curve-feed/cover.jpg</url><title>The Adoption Curve</title><link>https://cmw7684.github.io/adoption-curve-feed/</link></image>
     <itunes:category text="Technology"></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Friday 11 December: Model weights aren't copies - Getty v Stability AI</title>
+      <description>The Court of Appeal rejects Getty's appeal against Stability AI, ruling model weights aren't infringing copies, and what that means for a UK pensions group. In practice: what ChatGPT and other AI tools are telling pension members, with Heywood and PensionBee data; risk: GitLab's hidden agent instructions; plus the Friday mailbag on Azure Functions versus MCP and finance dashboards, and the week in review. Try this week: use GitHub Copilot agent mode to audit every file your coding agents read as instructions.</description>
+      <itunes:summary>The Court of Appeal rejects Getty's appeal against Stability AI, ruling model weights aren't infringing copies, and what that means for a UK pensions group. In practice: what ChatGPT and other AI tools are telling pension members, with Heywood and PensionBee data; risk: GitLab's hidden agent instructions; plus the Friday mailbag on Azure Functions versus MCP and finance dashboards, and the week in review. Try this week: use GitHub Copilot agent mode to audit every file your coding agents read as instructions.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 07:01:40 +0000</pubDate>
+      <guid isPermaLink="false">curve-7b44e82b19858c34</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/4fdc781a7ea08d64553f1c360c23862b.mp4?Expires=1797638400&amp;Signature=Tccl6kM4fs0pATruv0ooBJ5Oi44qU9fqkeHwaVy-jHWaf2~ZTlSolgohfJRyT6jQFz~D~8c2qX0iR1jvruH2VavK1F7dBm1QlBSMTasKbHSGOc8EWB1uq28R1EO99ueWQlTjpJZoCT7JYYi7Ti2cd15PcZ2-uA~XO~v3gi~-qIdREEbobyR-R5XoYm6nqDnaMz-Gkw041AHFK2LIDr9ErJ9RPF2kDFHSqvf-lFdlFx7ynivspLCpp~i9aWiztWnh-pcCSeqB5Vkbtg32Tgi86nHzQJ7svzvg-a3Zz37lnAUVkslcG3BKQe6bsnIbL5ycktpxyWouVYGqvuahiPWJPg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Thursday 10 December: Agents as colleagues - Google's Gemini agent and team minis</title>
       <description>Google rolls out its Gemini agent for business globally, with 'minis' coworker agents that get their own identity and inbox, plus Claude and OpenAI models inside; what agents-as-colleagues means for a Microsoft shop. In practice: Allianz UK's BRIAN guidance assistant for underwriters. Risk: a 531-domain prompt-injection campaign tricking AI coding agents into pushing repos to an attacker. Adoption and Hype Check: UK government Copilot evidence, and Google's 35 percent coding claim tested. Try this: build a SharePoint agent on one procedures library and test it with 20 known-answer questions.</description>

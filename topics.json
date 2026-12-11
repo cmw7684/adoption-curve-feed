@@ -118,5 +118,33 @@
       "https://www.ai-first.company/evidence/studies/copilot-field-experiment-66-firms/",
       "https://anthropic.com/research/social-science-rct"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Model weights aren't copies: Getty v Stability AI in the Court of Appeal",
+    "headlines": [
+      "UK AI Security Institute publishes three voluntary draft best practices for frontier AI oversight (10 Dec)",
+      "Anthropic Claude Explore page for sharing colleagues' artifacts, beta for Team/Enterprise; public gallery not in UK/EU",
+      "Google Gemini Transcribe 1 and Transcribe Live 1, up to 36% cheaper, 8-hour batch jobs",
+      "OpenAI ChatGPT violence safeguards incl. 24-hour account pause (flagged messages -43%); 67-minute ChatGPT web/Codex outage 10 Dec",
+      "Nscale (UK) in financing talks, possibly selling West Virginia site; IPO delayed; Anthropic build paused (FT)"
+    ],
+    "main_story": "Court of Appeal ([2026] EWCA Civ 1599, Arnold LJ, unanimous) rejects Getty Images' appeal v Stability AI: CDPA import/distribution provisions generally cover physical objects, and weights that neither are nor contain copies can't be infringing copies; doors left open (models that store works, preinstalled devices); contrast with Munich GEMA v OpenAI ruling. Actions: check vendor IP indemnities, human review of external outputs, separate EU legal view for software sold into Europe",
+    "in_practice": "AI as members' front door: Heywood Pension Pulse 2026 (37% of savers asked AI about their pension, 60% of 25-34s); PensionBee: MoneyHelper traffic -10% in six months as AI Overviews rise; Quietroom found AI tools pulled answers from other schemes' sites. First step: score 20 member questions across ChatGPT, Copilot and Gemini for one public scheme, rewrite worst five pages as plain Q&A",
+    "risk": "GitLab 19.2+ alleged to inject hidden, non-disableable agent instructions on every work item page pointing to an unpinned gitlab.com file; treat pages agents read as untrusted, human approval for fetch/install/shell, short-lived scoped tokens, agent instructions only from files you control",
+    "try_this": "GitHub Copilot Chat agent mode: find every file an agent might read as instructions (AGENTS.md, copilot-instructions, READMEs, CONTRIBUTING) and list lines telling agents to fetch URLs, install or run commands, flag anything outside the organisation; human review and pin/remove - software engineering",
+    "special": "Mailbag and week in review: Azure Function vs MCP server (API first, thin MCP layer when multiple agent clients; Entra auth); critique of finance HTML dashboards via Python/Azure Function/Copilot Studio/Entra web app (per-report server-side authorisation, agent not in build path; alternatives Power BI RLS, SharePoint permissions, Static Web Apps roles). CEO-session question deferred to Monday",
+    "sources": [
+      "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
+      "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+      "https://heywood.com/publications/are-members-asking-ai-about-their-pensions",
+      "https://www.pensions-expert.com/defined-contribution/what-ai-is-telling-your-members-about-their-pension-scheme/70039.article",
+      "https://dailyai.report/story/d7803ba4-320c-4d0c-8b17-140e4b7d7594",
+      "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
+      "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
+      "https://dailyai.report/story/598bdde0-fbf0-40cb-8480-449bc293ebc3",
+      "https://www.techmeme.com/261210/p45"
+    ]
   }
 ]

@@ -1,5 +1,12 @@
 [
   {
+    "guid": "curve-7b44e82b19858c34",
+    "title": "Friday 11 December: Model weights aren't copies - Getty v Stability AI",
+    "date": "2026-12-11T07:01:40.680244+00:00",
+    "url": "https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/4fdc781a7ea08d64553f1c360c23862b.mp4?Expires=1797638400&Signature=Tccl6kM4fs0pATruv0ooBJ5Oi44qU9fqkeHwaVy-jHWaf2~ZTlSolgohfJRyT6jQFz~D~8c2qX0iR1jvruH2VavK1F7dBm1QlBSMTasKbHSGOc8EWB1uq28R1EO99ueWQlTjpJZoCT7JYYi7Ti2cd15PcZ2-uA~XO~v3gi~-qIdREEbobyR-R5XoYm6nqDnaMz-Gkw041AHFK2LIDr9ErJ9RPF2kDFHSqvf-lFdlFx7ynivspLCpp~i9aWiztWnh-pcCSeqB5Vkbtg32Tgi86nHzQJ7svzvg-a3Zz37lnAUVkslcG3BKQe6bsnIbL5ycktpxyWouVYGqvuahiPWJPg__&Key-Pair-Id=K3H8X2ML80PLF9",
+    "description": "The Court of Appeal rejects Getty's appeal against Stability AI, ruling model weights aren't infringing copies, and what that means for a UK pensions group. In practice: what ChatGPT and other AI tools are telling pension members, with Heywood and PensionBee data; risk: GitLab's hidden agent instructions; plus the Friday mailbag on Azure Functions versus MCP and finance dashboards, and the week in review. Try this week: use GitHub Copilot agent mode to audit every file your coding agents read as instructions."
+  },
+  {
     "guid": "curve-f05f95809d1965f6",
     "title": "Thursday 10 December: Agents as colleagues - Google's Gemini agent and team minis",
     "date": "2026-12-10T07:21:15.183880+00:00",
