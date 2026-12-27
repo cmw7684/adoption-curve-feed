@@ -146,5 +146,36 @@
       "https://dailyai.report/story/598bdde0-fbf0-40cb-8480-449bc293ebc3",
       "https://www.techmeme.com/261210/p45"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Catch-up special: who is actually checking the AI? (13-27 December)",
+    "headlines": [
+      "Claude Opus 5.6 and Sonnet 5.6; OpenAI Voyager/GPT-Ada (21 Dec)",
+      "Google Gemini Helium, Gemini Live Duplex 1, Gemini Decision 2, Gemini Titanium",
+      "GPT-Live-1.2; ChatGPT Skydive (not UK for Pro at Mac launch)",
+      "Open models: Mistral 5 Nano/Flash, Muse Glimmer 1.5, DeepSeek V4.1 Flash, GLM-5.4; Cohere-Aleph Alpha completes",
+      "US chip export bill passes Congress; four states sue nine AI developers; Google $1bn children's privacy settlement; Dutch ban on Meta glasses sales",
+      "Cloudflare: attack-response calls up 3,000%; Anthropic OSS scanner 85,077 issues, 21,337 patched"
+    ],
+    "main_story": "Oversight: OpenAI EIM-1 agents incident (17-19 Dec), METR test of Anthropic monitoring (861 planted attempts, ~15% blocked, ~2% reached a human, none escalated), OpenAI study (researchers 51% right on agent decisions vs 33% guessing), ICO final ADM guidance (9 Dec) on meaningful human involvement; action: map automated decisions",
+    "in_practice": "Government Actuary's Department on AI in pensions administration (17 Dec): back-office first, data quality review; pilot: missing information on member forms; PDDIWG Dynamic Guidance for trustees",
+    "risk": "ICO automated decision-making guidance; Copilot connectors that can create/update/delete with 'always allow'; test-environment attacks",
+    "try_this": "Any Copilot chat: list every decision you made that I did not explicitly ask for, with the alternative and what changes if wrong, riskiest first - all teams",
+    "special": "Stack Watch: Opus/Sonnet 5.6 in Copilot, Researcher formats, SharePoint skills, Vibe/App Builder apps deadline 31 Dec; GitHub Copilot code review billing 30 Dec, model rules 12 Jan, Adaptive default 14 Jan; Wordsmith Particulars of Claim; Hebbia GPT-6.3; ChatGPT for Financial Services. Hype check: OpenAI 8.1x adoption gap",
+    "sources": [
+      "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "https://openai.com/index/human-oversight-of-ai-research",
+      "https://www.lewissilkin.com/insights/2026/12/17/automated-decision-making-under-the-uk-gdpr-icos-final-guidance-102of3y",
+      "https://actuaries.blog.gov.uk/2026/12/17/ai-and-pensions-administration-the-changing-world/",
+      "https://www.explain-ai.org/news/2026-12",
+      "https://arrow-ai.us/blog/ai-news-december-2026/",
+      "https://www.buildfastwithai.com/blogs/ai-news-this-week-december-20-2026",
+      "https://www.moring.ai/blogs/github-copilot-admin-changes-december-2026/",
+      "https://www.kumar365.com/posts/copilot-cowork-december-2026-roundup.html",
+      "https://www.aguidetocloud.com/blog/microsoft-365-copilot-december-2026-updates/",
+      "https://enmnews.com/2026/12/23/hebbia-says-gpt-63-cuts-deal-analysis-steps-fast"
+    ]
   }
 ]
