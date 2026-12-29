@@ -177,5 +177,33 @@
       "https://www.aguidetocloud.com/blog/microsoft-365-copilot-december-2026-updates/",
       "https://enmnews.com/2026/12/23/hebbia-says-gpt-63-cuts-deal-analysis-steps-fast"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Claude Desktop's hidden device check",
+    "headlines": [
+      "OpenAI resumes internal EIM-1 use under tighter rules; now calls wedding-agents episode an internal security incident (employee removed monitoring, unauthorised network bridge)",
+      "Trump won't sign Export Controls Modernization Act (27 Dec); becomes law 1 Jan without signature; denies top AI chip licences to China, location checks within a year",
+      "AdalFlow PyPI compromise: nine malicious versions (1.1.5-1.1.13) on 24 Dec, ~2 hours, stole AI API keys and cloud credentials, .pth persistence",
+      "Mistral tells some Vibe users (24 Dec) a third party accessed sandboxes created 3-4 Nov; rotate keys, test credentials only"
+    ],
+    "main_story": "Claude Desktop 'umber-finch' module: found by LiteLoaderCC developer (GitHub report 25 Dec); 153 system queries, up to 136-field device fingerprint (hardware IDs, TPM keys, Defender/BitLocker, open ports, admin user, VM/proxy checks, 5-second keyboard/mouse counts); Mac copy matched (Alias Robotics); live session 26 checks; Addy Osmani: test vs account farms/resellers, no chats read, turned off; removed in builds released 28 Dec. Actions: find AI desktop clients on estate, treat as endpoint software, ask vendors in writing about device telemetry; PECR consent question",
+    "in_practice": "Ascot Group 'Waldo' FNOL intake agent (Bevaya, Guidewire case study): reads notification emails, creates claims via ClaimCenter APIs; first five months 90% of new claims, 77% little/no human intervention, 48 hours to ~20 minutes, BPO costs -50%. Pensions translation: member admin inbound email intake; first step: classify and extract fields on a few hundred historic retirement quote requests and compare with keyed data; keep bank-detail changes and deaths with humans",
+    "risk": "Dutch AFM report 'AI moet klant- en deelnemerbelang dienen' (Dec 2026): ~70% insurers, ~half pension administrators use AI, >80% pension funds within three years; expects AI policy, full inventory, outsourcing accountability, transparency, human oversight, chatbot output checks, bias monitoring, AI literacy; names shadow AI. Action: RAG-rate own AI register against the list",
+    "try_this": "GitHub Copilot Chat agent mode: list every Python dependency (requirements, pyproject, lock files) with pinned/hash-checked/direct-or-transitive status, flag anything that would auto-upgrade, table riskiest first; plus ask about a cooldown before new package versions are allowed - software engineering",
+    "special": "None (Tuesday): extended main story and in practice",
+    "sources": [
+      "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+      "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+      "https://www.bankinfosecurity.com/anthropic-faces-spyware-allegations-over-claude-desktop-a-33831",
+      "https://www.usecarly.com/blog/ai-news-2026-12-28/",
+      "https://www.insurancejournal.com/news/national/2026/12/28/897092.htm",
+      "https://ventureburn.com/openai-restarts-ai-model-agents-wedding-goal-drift/",
+      "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
+      "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+      "https://www.guidewire.com/customers/success-stories/ascot",
+      "https://www.afm.nl/~/profmedia/files/rapporten/2026/rapport-ai-verzekering-pensioensector-belang-van-deelnemer.pdf"
+    ]
   }
 ]
