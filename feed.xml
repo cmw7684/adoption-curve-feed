@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/adoption-curve-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A weekday AI briefing for an AI implementation lead in UK pensions: news, practical ideas, risks and regulation.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:56:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:07:51 +0000</lastBuildDate>
     <itunes:author>The Adoption Curve</itunes:author>
     <itunes:image href="https://cmw7684.github.io/adoption-curve-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/adoption-curve-feed/cover.jpg</url><title>The Adoption Curve</title><link>https://cmw7684.github.io/adoption-curve-feed/</link></image>
     <itunes:category text="Technology"></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Wednesday 30 December: Under oath - researchers say OpenAI and Anthropic bent safety rules</title>
+      <description>Seven current and former OpenAI and Anthropic researchers allege in sworn declarations that safety standards were lowered to ship products, and what that means for relying on vendor safety claims. In practice: Lloyds' agentic fraud investigation platform and how it measured accuracy; risk: an AI gateway (LiteLLM) master key stolen via a website flaw; Explainer: evals. Try This Week: use Copilot to draft a 25-question golden test set from a procedures document and run it in Copilot Studio agent evaluation.</description>
+      <itunes:summary>Seven current and former OpenAI and Anthropic researchers allege in sworn declarations that safety standards were lowered to ship products, and what that means for relying on vendor safety claims. In practice: Lloyds' agentic fraud investigation platform and how it measured accuracy; risk: an AI gateway (LiteLLM) master key stolen via a website flaw; Explainer: evals. Try This Week: use Copilot to draft a 25-question golden test set from a procedures document and run it in Copilot Studio agent evaluation.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 07:07:51 +0000</pubDate>
+      <guid isPermaLink="false">curve-fb21b1066f336ea8</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/6421d196e44824f4d6e4a9dd492feec5.mp4?Expires=1799280000&amp;Signature=exQvtACyC0RTw4~Bx-XjE1Sg-PLAqYu34LCr0lseR7v-GHFhcr7oiMOFhtkOhRGAl~BZDFdSGXdsmf5xSAnqQ9Z01fC0JGasdIS5tsRuSTxl4lIn3HOkAibckJkjPdl-2HZdj2EYtJU7CzlSX9AqJDKxCE6BKLmDwBGWZnROJVPmR7cVq9~XOoSNpNsXaVxdrgAYmbq1YxuTTye3x~gogylSk2wwBHYWXxnr77zF9tF1dVq~tM2XXqqGpQUictBNmjFs2qunRlnuqdBJwSbXOoEYtbJugiczKU4AQAC8I8H8ErJw3yKx1HQ3MJo7KQMeuskdpCtibfmyCfS4Zqf2DA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Tuesday 29 December: Claude Desktop's hidden device check</title>
       <description>A hidden 'umber finch' module in Claude Desktop that fingerprinted users' computers, now removed, and what it means for governing A.I. desktop apps. Plus Ascot's A.I. agent that opens 90% of claims from emails (and how member admin could try it), and the Dutch AFM's expectations for A.I. in insurers and pension funds. Try This Week: a GitHub Copilot check of unpinned Python dependencies after the AdalFlow supply-chain attack.</description>

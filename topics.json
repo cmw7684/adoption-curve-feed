@@ -205,5 +205,37 @@
       "https://www.guidewire.com/customers/success-stories/ascot",
       "https://www.afm.nl/~/profmedia/files/rapporten/2026/rapport-ai-verzekering-pensioensector-belang-van-deelnemer.pdf"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Under oath: researchers say OpenAI and Anthropic bent safety rules",
+    "headlines": [
+      "Google: attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon from a cloud test environment, 24-25 Dec, via employee credential flaw; no customer/training data accessed (Alphabet filing)",
+      "AWS guide to Bedrock Managed Agents for OpenAI (preview): Codex agent loop on Bedrock, AWS identity, commands on customer compute; guidance to treat tool results as untrusted and require human approval",
+      "China's first comprehensive AI law: 81-article, six-chapter draft at first reading in NPC Standing Committee; revised draft for comment next month",
+      "Anthropic: Claude Desktop device check was fraud test on <10% of personal-plan accounts; data deleted, code removed",
+      "Pallone (incoming House Energy and Commerce chair) wants AI CEOs to testify; CNBC: Altman, Amodei, Musk, Zuckerberg in February"
+    ],
+    "main_story": "Reuters (28 Dec): sworn declarations from seven current/former OpenAI and Anthropic researchers filed with four US states' lawsuit (RI, KY, NH, NM; public nuisance, ultrahazardous activity, injunction sought) allege lowered safety standards: OpenAI 'agent-swarms-are-safe' channel (Jasmine Wang), post-Hugging Face hack investigation reviewed ~10% of transcripts (Mikita Balesni), Mia Glaese named; Anthropic: Mrinank Sharma says Claude Opus 4 released despite concerns and a release-safeguards policy was watered down. Unverified, disputed by both companies. Actions: treat vendor safety docs as claims, own tests on model change, contract notice/pinning of model changes, avoid single-model dependency; FCA/TPR accountability stays with firm/trustees",
+    "in_practice": "Lloyds Banking Group agentic debit card fraud investigation platform (FStech, Oct 2026): specialist agents across up to nine stages, 10,600+ live cases in 90-day trial, >90% decision accuracy vs completed cases, 50 changes in 7 updates, systems per call 12-15 roughly halved (target 2-3), overrides -30%, humans decide; >\u00a3100m wider AI value in 2026. Pensions translation: bank-detail changes, transfer-out scam checks, death notifications; first step: answer key from 100 closed transfer cases",
+    "risk": "LiteLLM AI gateway compromise (Lupovis, 21 Dec): React2Shell in Next.js site -> LiteLLM master key -> $1m-budget virtual key with 'audit' alias, nine provider keys from Infisical; Wiz: ~9.6% of 3,074 public gateways default/no auth; 12 LiteLLM advisories in December. Actions: gateway off internet, no master key in apps, per-app budgeted keys, spend alerts, revoke at provider",
+    "try_this": "Copilot chat with a procedures document attached: generate 25 test questions (15 routine, 5 tricky, 5 not answered) with expected answer and section or 'not covered' as a table; expert corrects it; load into Copilot Studio agent evaluation and rerun on every change - member services and client service",
+    "special": "Explainer: Evals (golden sets, mechanical vs judged marking, LLM-as-judge, regression on change, measuring refusals/leakage/vulnerability, benchmarks vs own evals, evidence for FCA/TPR/auditors, traps, 50-question procedures assistant example, Copilot Studio agent evaluation)",
+    "sources": [
+      "https://live.euronext.com/en/financial-news/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court",
+      "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/",
+      "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html",
+      "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+      "https://scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+      "https://killtheai.com/news/top-10-ai-news-today-december-29-2026/",
+      "https://aiweekly.co/ai-news-today/edition/2026-12-29",
+      "https://daily.rclabs.in/day/2026-12-29",
+      "https://news.bgov.com/bloomberg-government-news/house-democrat-planning-hearing-with-top-ai-ceos-next-congress",
+      "https://fstech.co.uk/fst/Lloyds_Expands_Agentic_AI_Platform_For_Debit_Card_Fraud_Investigations.php",
+      "https://pasqualepillitteri.it/en/news/49141/litellm-react2shell-master-key-stolen",
+      "https://www.thepensionsregulator.gov.uk/en/media-hub/press-releases/2026-press-releases/tpr-clarifies-expectations-for-responsible-use-of-ai-in-workplace-pensions",
+      "https://learn.microsoft.com/microsoft-copilot-studio/analytics-agent-evaluation-intro"
+    ]
   }
 ]

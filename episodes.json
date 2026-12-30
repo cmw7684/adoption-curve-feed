@@ -1,5 +1,12 @@
 [
   {
+    "guid": "curve-fb21b1066f336ea8",
+    "title": "Wednesday 30 December: Under oath - researchers say OpenAI and Anthropic bent safety rules",
+    "date": "2026-12-30T07:07:51.074605+00:00",
+    "url": "https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/6421d196e44824f4d6e4a9dd492feec5.mp4?Expires=1799280000&Signature=exQvtACyC0RTw4~Bx-XjE1Sg-PLAqYu34LCr0lseR7v-GHFhcr7oiMOFhtkOhRGAl~BZDFdSGXdsmf5xSAnqQ9Z01fC0JGasdIS5tsRuSTxl4lIn3HOkAibckJkjPdl-2HZdj2EYtJU7CzlSX9AqJDKxCE6BKLmDwBGWZnROJVPmR7cVq9~XOoSNpNsXaVxdrgAYmbq1YxuTTye3x~gogylSk2wwBHYWXxnr77zF9tF1dVq~tM2XXqqGpQUictBNmjFs2qunRlnuqdBJwSbXOoEYtbJugiczKU4AQAC8I8H8ErJw3yKx1HQ3MJo7KQMeuskdpCtibfmyCfS4Zqf2DA__&Key-Pair-Id=K3H8X2ML80PLF9",
+    "description": "Seven current and former OpenAI and Anthropic researchers allege in sworn declarations that safety standards were lowered to ship products, and what that means for relying on vendor safety claims. In practice: Lloyds' agentic fraud investigation platform and how it measured accuracy; risk: an AI gateway (LiteLLM) master key stolen via a website flaw; Explainer: evals. Try This Week: use Copilot to draft a 25-question golden test set from a procedures document and run it in Copilot Studio agent evaluation."
+  },
+  {
     "guid": "curve-798975f79e5f1b93",
     "title": "Tuesday 29 December: Claude Desktop's hidden device check",
     "date": "2026-12-29T06:56:53.433826+00:00",
