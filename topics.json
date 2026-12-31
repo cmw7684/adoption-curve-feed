@@ -217,7 +217,7 @@
       "Pallone (incoming House Energy and Commerce chair) wants AI CEOs to testify; CNBC: Altman, Amodei, Musk, Zuckerberg in February"
     ],
     "main_story": "Reuters (28 Dec): sworn declarations from seven current/former OpenAI and Anthropic researchers filed with four US states' lawsuit (RI, KY, NH, NM; public nuisance, ultrahazardous activity, injunction sought) allege lowered safety standards: OpenAI 'agent-swarms-are-safe' channel (Jasmine Wang), post-Hugging Face hack investigation reviewed ~10% of transcripts (Mikita Balesni), Mia Glaese named; Anthropic: Mrinank Sharma says Claude Opus 4 released despite concerns and a release-safeguards policy was watered down. Unverified, disputed by both companies. Actions: treat vendor safety docs as claims, own tests on model change, contract notice/pinning of model changes, avoid single-model dependency; FCA/TPR accountability stays with firm/trustees",
-    "in_practice": "Lloyds Banking Group agentic debit card fraud investigation platform (FStech, Oct 2026): specialist agents across up to nine stages, 10,600+ live cases in 90-day trial, >90% decision accuracy vs completed cases, 50 changes in 7 updates, systems per call 12-15 roughly halved (target 2-3), overrides -30%, humans decide; >\u00a3100m wider AI value in 2026. Pensions translation: bank-detail changes, transfer-out scam checks, death notifications; first step: answer key from 100 closed transfer cases",
+    "in_practice": "Lloyds Banking Group agentic debit card fraud investigation platform (FStech, Oct 2026): specialist agents across up to nine stages, 10,600+ live cases in 90-day trial, >90% decision accuracy vs completed cases, 50 changes in 7 updates, systems per call 12-15 roughly halved (target 2-3), overrides -30%, humans decide; >£100m wider AI value in 2026. Pensions translation: bank-detail changes, transfer-out scam checks, death notifications; first step: answer key from 100 closed transfer cases",
     "risk": "LiteLLM AI gateway compromise (Lupovis, 21 Dec): React2Shell in Next.js site -> LiteLLM master key -> $1m-budget virtual key with 'audit' alias, nine provider keys from Infisical; Wiz: ~9.6% of 3,074 public gateways default/no auth; 12 LiteLLM advisories in December. Actions: gateway off internet, no master key in apps, per-app budgeted keys, spend alerts, revoke at provider",
     "try_this": "Copilot chat with a procedures document attached: generate 25 test questions (15 routine, 5 tricky, 5 not answered) with expected answer and section or 'not covered' as a table; expert corrects it; load into Copilot Studio agent evaluation and rerun on every change - member services and client service",
     "special": "Explainer: Evals (golden sets, mechanical vs judged marking, LLM-as-judge, regression on change, measuring refusals/leakage/vulnerability, benchmarks vs own evals, evidence for FCA/TPR/auditors, traps, 50-question procedures assistant example, Copilot Studio agent evaluation)",
@@ -236,6 +236,34 @@
       "https://pasqualepillitteri.it/en/news/49141/litellm-react2shell-master-key-stolen",
       "https://www.thepensionsregulator.gov.uk/en/media-hub/press-releases/2026-press-releases/tpr-clarifies-expectations-for-responsible-use-of-ai-in-workplace-pensions",
       "https://learn.microsoft.com/microsoft-copilot-studio/analytics-agent-evaluation-intro"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Would you let an AI agent invest for you? The FCA asks the public",
+    "headlines": [
+      "NYT (30 Dec): SpaceX engineers used Claude to help train Grok for over a year; 1m-example project stopped at ~100k; Musk says he cut off Claude over 'tainted data', claims Tesla long-term Anthropic deal (unconfirmed)",
+      "Amodei (30 Dec): security is Anthropic's top 2027 priority even if development slows; attacks this week avoided; backs law tying compute access to security milestones",
+      "India MeitY (30 Dec Lok Sabha reply): no sensitive govt data on unapproved external AI; Official Secrets Act applies; IndiaAI open-weight models on govt infrastructure allowed",
+      "House Energy and Commerce hearing with five tech CEOs set for 9 Feb 2027 (Pallone)"
+    ],
+    "main_story": "FCA press release and Attest survey (29 Dec, 667 UK adults) on personal AI agents: 12% comfortable letting an agent invest £100 without approving each trade (8% within limits, 4% no limits); 19% would let agent recommend and switch a product with approval; ~50% uncomfortable with moving money; 16% used an agent (30% of 18-24s); 32% expect no protection, 18% don't know. Charlotte Clark: help vs permission to act. Consumer guidance: check provider allows agent access, limits in settings, no passwords, hidden-instruction fraud. Pensions angle: portal terms on agent access, detect agent traffic, step-up checks on transfers/bank detail changes/switches, member comms, delegated revocable permissions for Procentia-style software, Consumer Duty foreseeable harm",
+    "in_practice": "Liberty Mutual 'agentic engineering factory' (Fortune, 16 Dec): IT backlog in 5 weeks vs ~6 months (company figure); overnight 'night shift' agent pilot; Caldas 'long way from self-healing'. Zurich's Bessette: bad process just gets faster. First step for Procentia: replay 20 closed low-risk tickets through GitHub Copilot coding agent and compare; admin: read-only overnight exception triage",
+    "risk": "India MeitY ban on sensitive data in unapproved AI plus approved in-house alternative; lesson for shadow AI: data classification-to-tool table, make approved route easiest, explicit consequences plus amnesty on current use, review quarterly",
+    "try_this": "Wordsmith on member portal/app terms: find clauses that allow, prohibit or ignore automated/AI-agent access (password sharing, screen scraping, third-party access), quote them, explain gaps, suggest wording; lawyer reviews - legal and compliance",
+    "special": "Adoption and Hype Check: '1% of Copilot users weekly' claim (Digital Trends: 20m paid seats / 450m commercial seats x 20-30% weekly use among licensed) - headline misleading, idle-licence problem real; Forrester phased rollouts with success criteria (EMEA bank expanded only after measured gains); Zurich 10,000+ Copilot rollout; track per-team weekly active use, measured use cases, 30-day idle licences to reassign; champions network diagnoses low-use teams",
+    "sources": [
+      "https://ai.info/news/fca-warning-ai-agents-investing-consumers",
+      "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "https://www.fca.org.uk/consumers/using-personal-ai-agents",
+      "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+      "https://finance.yahoo.com/technology/ai/articles/spyware-debacle-anthropic-makes-security-043619190.html",
+      "https://www.business-standard.com/india-news/govt-warns-officials-against-sharing-sensitive-data-with-foreign-ai-models-126123100125_1.html",
+      "https://www.aiaffairs.com/government/india-sensitive-data-unapproved-ai-government-models/",
+      "https://ai.info/news/house-ai-ceos-hearing-february-2027",
+      "https://fortune.com/2026/12/16/insurers-are-betting-big-on-ai-heres-where-they-are-seeing-gains-and-changing-workflows-from-underwriting-to-claims-processing/",
+      "https://digitaltrends.com/computing/microsoft-pushed-copilot-everywhere-but-barely-anyone-bought-it-and-even-fewer-use-it-report",
+      "https://www.forrester.com/blogs/the-copilot-reality-check-what-enterprise-adoption-data-reveals-about-the-ai-boom/"
     ]
   }
 ]
