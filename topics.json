@@ -265,5 +265,32 @@
       "https://digitaltrends.com/computing/microsoft-pushed-copilot-everywhere-but-barely-anyone-bought-it-and-even-fewer-use-it-report",
       "https://www.forrester.com/blogs/the-copilot-reality-check-what-enterprise-adoption-data-reveals-about-the-ai-boom/"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Anthropic admits sending Claude chat titles to a fraud vendor",
+    "headlines": [
+      "White House AI accord signatories (OpenAI, Anthropic, Google, Meta, Nvidia, SpaceX; Amazon, Microsoft later) met 31 Dec deadline: outside safety monitors, internal assurance teams, board committees (Clayton to Semafor); voluntary, auditors unnamed",
+      "Gemini 3.8 Flash and 3.6 Flash API prices double from 1 Jan ($0.75->$1.50 input, $3.75->$7.50 output per 1M tokens); end of launch discounts",
+      "Colorado ADMT Act (SB 26-189) and Chatbot Safety Act (HB 26-1263) in force 1 Jan: pre-use notice, adverse decision explanation in 30 days, AG enforcement up to $20,000 per violation, 3-month ADMT enforcement pause",
+      "Boswell v. Anthropic proposed class action (N.D. Cal., 30 Dec) over Claude Desktop Umber Finch device check"
+    ],
+    "main_story": "Anthropic disclosed that Claude web and Desktop (all plans, June 2024-Dec 2026), Claude Code web/Desktop and Claude Duet sent chat/project/artifact titles, page addresses and in limited cases mobile location (app releases Sept 2025-July 2026) to fraud vendor Sift; not API, Bedrock, Vertex, Microsoft Foundry, Claude Code terminal, Claude for Government. 'Sift doesn't need all this data, and we shouldn't have sent it.' CTO Rahul Patil apology ('too slow in our communication'): privacy principles, vendor audit with findings, remove unneeded collection, more privacy staff. Fix: app 1.260709+, refresh tabs, restart Desktop. Actions: find work use of claude.ai/Desktop, DPO breach assessment (72h from awareness), written question to Microsoft on Claude in M365 Copilot, add fraud/analytics/telemetry metadata questions and sub-processor notice to AI supplier due diligence; Procentia-style products check own analytics vendors",
+    "in_practice": "Henderson Brothers (Pittsburgh insurance agency, ~200 staff, incl. retirement plan consulting) Copilot Studio capacity planning agent: ranks service reps for new accounts with reasoning, manager decides; built in ~half a day via CData connector and Fabric; 3-4 hours per assignment to minutes; 10 more use cases; earlier custom POC took 6 months. Pensions translation: allocating new scheme onboardings/complex casework; first step: read-only on workload report and skills matrix, compare with last 20 manager allocations; staff fairness and transparency",
+    "risk": "ICO guidance on AI-generated subject access requests (11 Nov 2026): valid regardless of AI, inaccuracies don't invalidate, one month, AI not itself complexity, metadata requests; actions: clarify (pauses clock), reasonable and proportionate search under DUAA documented, identity/authority checks, burden to prove manifestly excessive, update SAR procedure",
+    "try_this": "Hebbia Matrix over AI suppliers' DPAs, sub-processor lists and privacy notices: columns for sub-processors and purpose, data incl. metadata/telemetry, retention, change notification, fraud/analytics vendors; quote clauses, 'not stated' where silent; blanks become supplier questions (Copilot chat as smaller alternative) - procurement, data protection, legal",
+    "special": "Mailbag and week in review: no mailbag; question we hear a lot - how to find out when a vendor changes model, price or data practices (named vendor owner, Message Center/GitHub changelog/release notes, monthly 30-min review, UK GDPR Art 28 sub-processor change notices to monitored inbox, API spend alerts, rerun evals on model change); recap: trust and who checks it (device check to apology, sworn declarations, auditors, FCA agents survey, 1% Copilot claim)",
+    "sources": [
+      "https://www.unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift/",
+      "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+      "https://stockanalysis.com/news/anthropic-admits-sending-chat-titles-outside-firm/",
+      "https://aiweekly.co/ai-news-today",
+      "https://letsdatascience.com/news/semafor-ai-labs-hire-outside-safety-auditors-under-white-hou-820c52fc",
+      "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
+      "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash",
+      "https://labs.cloudsecurityalliance.org/research/csa-research-note-colorado-admt-chatbot-final-rules-20261222/",
+      "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+      "https://www.trowers.com/insights/ai-assisted-subject-access-requests-key-lessons-from-the-icos-new-guidance"
+    ]
   }
 ]

@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/adoption-curve-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A weekday AI briefing for an AI implementation lead in UK pensions: news, practical ideas, risks and regulation.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:11:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:03:40 +0000</lastBuildDate>
     <itunes:author>The Adoption Curve</itunes:author>
     <itunes:image href="https://cmw7684.github.io/adoption-curve-feed/cover.jpg"/>
     <image><url>https://cmw7684.github.io/adoption-curve-feed/cover.jpg</url><title>The Adoption Curve</title><link>https://cmw7684.github.io/adoption-curve-feed/</link></image>
     <itunes:category text="Technology"></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Friday 1 January: Anthropic admits sending Claude chat titles to a fraud vendor</title>
+      <description>Anthropic's disclosure that Claude web and Desktop sent chat titles, page addresses and some location data to fraud vendor Sift for two and a half years, plus the CTO's apology and what a pensions group should check. In practice: Henderson Brothers' Copilot Studio agent for allocating new work; risk: the ICO's guidance on AI-generated subject access requests; Mailbag and week in review on spotting vendor changes before they bite. Try this week: use a Hebbia Matrix to map what your AI suppliers' sub-processors receive, including metadata.</description>
+      <itunes:summary>Anthropic's disclosure that Claude web and Desktop sent chat titles, page addresses and some location data to fraud vendor Sift for two and a half years, plus the CTO's apology and what a pensions group should check. In practice: Henderson Brothers' Copilot Studio agent for allocating new work; risk: the ICO's guidance on AI-generated subject access requests; Mailbag and week in review on spotting vendor changes before they bite. Try this week: use a Hebbia Matrix to map what your AI suppliers' sub-processors receive, including metadata.</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 07:03:40 +0000</pubDate>
+      <guid isPermaLink="false">curve-68fc13ed9ba9f97d</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/7552b5bf2f31c0772a81df6dbc4a2c92.mp4?Expires=1799452800&amp;Signature=iGOzTdxmhlGh4N7Vi7JLNKdaSzsnK9ABKnZoGJ-Sy05TslqFg4VA9sJMuAdQjkNhRixhOxmvOjlRjXpJAET1vQS8o2QpgVAb403YoT-R9Mp8eWpFB6tUWD4ZZAMQiI7r2XSahASqh9isfN-sLxhN80WDCmHOCXkgGONL5NG69qlo58w1vKztLrZYuRWItYQEjQWaO4DE3qH~5NjGtSuAlwYq3i2QFc6uZLWbYX6PY6~-6Y9-Xm9WItBv1ffiTD6qEp7t~jahWq1Ma5camY7WqbVPBUuPheVq0tiGEZnPT83wvAEQa0vy60j5vMGFH8S46XJv36YoLEYhmGivL40Xtw__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Thursday 31 December: Would you let an AI agent invest for you? The FCA asks the public</title>
       <description>The FCA's new survey and warning on personal AI agents acting with people's money, and what it means for pension portals, transfers and member communications. In practice: Liberty Mutual's agentic engineering factory; risk: India's ban on sensitive data in unapproved AI and the shadow AI lesson; Adoption and Hype Check tests the '1% of Copilot users' claim. Try this week: use Wordsmith to check whether your member portal terms say anything about AI agent access.</description>

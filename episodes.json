@@ -1,5 +1,12 @@
 [
   {
+    "guid": "curve-68fc13ed9ba9f97d",
+    "title": "Friday 1 January: Anthropic admits sending Claude chat titles to a fraud vendor",
+    "date": "2027-01-01T07:03:40.613019+00:00",
+    "url": "https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/7552b5bf2f31c0772a81df6dbc4a2c92.mp4?Expires=1799452800&Signature=iGOzTdxmhlGh4N7Vi7JLNKdaSzsnK9ABKnZoGJ-Sy05TslqFg4VA9sJMuAdQjkNhRixhOxmvOjlRjXpJAET1vQS8o2QpgVAb403YoT-R9Mp8eWpFB6tUWD4ZZAMQiI7r2XSahASqh9isfN-sLxhN80WDCmHOCXkgGONL5NG69qlo58w1vKztLrZYuRWItYQEjQWaO4DE3qH~5NjGtSuAlwYq3i2QFc6uZLWbYX6PY6~-6Y9-Xm9WItBv1ffiTD6qEp7t~jahWq1Ma5camY7WqbVPBUuPheVq0tiGEZnPT83wvAEQa0vy60j5vMGFH8S46XJv36YoLEYhmGivL40Xtw__&Key-Pair-Id=K3H8X2ML80PLF9",
+    "description": "Anthropic's disclosure that Claude web and Desktop sent chat titles, page addresses and some location data to fraud vendor Sift for two and a half years, plus the CTO's apology and what a pensions group should check. In practice: Henderson Brothers' Copilot Studio agent for allocating new work; risk: the ICO's guidance on AI-generated subject access requests; Mailbag and week in review on spotting vendor changes before they bite. Try this week: use a Hebbia Matrix to map what your AI suppliers' sub-processors receive, including metadata."
+  },
+  {
     "guid": "curve-e93653fff2da7559",
     "title": "Thursday 31 December: Would you let an AI agent invest for you? The FCA asks the public",
     "date": "2026-12-31T07:11:37.740881+00:00",
